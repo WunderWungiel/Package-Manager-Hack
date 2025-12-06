@@ -1,0 +1,11 @@
+--- main.cc.orig	2012-05-09 09:49:15.000000000 +0200
++++ main.cc	2025-12-06 17:14:37.391920012 +0100
+@@ -269,7 +269,7 @@
+ 	setenv("HOME", "/root", 0);
+ 	setenv("TMPDIR", "/var/tmp", 0);
+         setenv("DISPLAY", ":0", 0);
+-	unsetenv("AEGIS_FIXED_ORIGIN");
++	setenv("AEGIS_FIXED_ORIGIN", "com.nokia.maemo", 0);
+ 
+ 	g_type_init();
+ 	g_thread_init(NULL);
