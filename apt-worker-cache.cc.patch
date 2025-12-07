@@ -1,0 +1,17 @@
+--- apt-worker-cache.cc.orig	2012-05-09 09:49:15.000000000 +0200
++++ apt-worker-cache.cc	2025-12-07 14:04:23.713094945 +0100
+@@ -1538,14 +1538,6 @@
+   domain_t best = find_best_domain (ver);
+   domain_t inst = extra_info[pkg->ID].domain;
+ 
+-  if (inst != DOMAIN_INVALID && !domain_dominates_or_is_equal (best, inst))
+-    {
+-      g_set_error (error, PKGMGRD_ERROR, ERROR_INSTALLED_MORE_TRUSTED,
+-                   "Package version in wrong domain: installed from '%s', not updating from '%s'.",
+-                   domain_get_name (inst), domain_get_name (best));
+-      return false;
+-    }
+-
+   return true;
+ }
+ 
