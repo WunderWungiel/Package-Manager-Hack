@@ -1,2 +1,2 @@
 # Package-Manager-Hack
-Hacked Nokia package manager source for Harmattan
+> This project has moved to Codeberg: [codeberg.org/WunderWungiel/Package-Manager-Hack](https://codeberg.org/WunderWungiel/Package-Manager-Hack)
